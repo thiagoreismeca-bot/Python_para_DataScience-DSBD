@@ -13,7 +13,7 @@ for i in range(quantidade):
 
 # Adiciona a temperatura digitada a variável
 
-soma += temperatura
+    soma += temperatura
 
 if temperatura > 80:
     alertas +=1
