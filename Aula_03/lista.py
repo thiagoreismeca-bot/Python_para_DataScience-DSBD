@@ -18,3 +18,8 @@ print(vendas)
 vendas[3] = 720.00  # Substituir valores
 print(vendas)
 
+vendas.sort()  # Ordenamento crescente
+
+vendas.pop(1)
+
+
